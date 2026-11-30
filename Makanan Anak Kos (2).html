@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Makanan Anak Kos</title>
+<meta name="description" content="Rekomendasi tempat makan murah di Kota Malang dari sesama mahasiswa dan anak kos, lengkap dengan menu, harga, dan lokasi.">
+<meta property="og:title" content="Makanan Anak Kos">
+<meta property="og:description" content="Cari tempat makan murah di Malang sesuai budget harian.">
+<meta name="theme-color" content="#FFF7E8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF7E8;--surf:#FFFDF8;--ink:#3B2614;--mute:#7A624C;--line:#F0DFC3;--sage:#F28C28;--sage-d:#C2570A;--mist:#FFE9BF;--blue:#FFC93C;--sand:#FFEFD6;--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2A1E14;--surf:#35271B;--ink:#FBEFD9;--mute:#CDB596;--line:#4B3A29;--sage:#FFA94D;--sage-d:#FFB867;--mist:#44331F;--blue:#FFC93C;--sand:#3D2E1E;--on:#2A1E14;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2A1E14;--surf:#35271B;--ink:#FBEFD9;--mute:#CDB596;--line:#4B3A29;--sage:#FFA94D;--sage-d:#FFB867;--mist:#44331F;--blue:#FFC93C;--sand:#3D2E1E;--on:#2A1E14;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(2.6rem,7vw,4.6rem)}h2{font-size:clamp(1.9rem,4vw,2.7rem)}h3{font-size:1.5rem}
+p{margin:0}a{color:inherit}
+.w{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-family:"Instrument Serif",serif;font-size:1.55rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--sage)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--mute);padding:6px 12px;border-radius:99px;font-size:.95rem;transition:background .2s,color .2s}
+nav a:hover{background:var(--mist);color:var(--ink)}
+nav a.on{background:var(--mist);color:var(--ink);font-weight:500}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--sage-d);outline-offset:2px}
+.btn{display:inline-block;border:0;cursor:pointer;font:500 1rem Figtree,sans-serif;background:var(--sage-d);color:var(--on);padding:12px 24px;border-radius:99px;text-decoration:none;transition:transform .2s,opacity .2s}
+.btn:hover{opacity:.9;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--mist)}
+.hero{padding:96px 0 72px}
+.hero p.lead{max-width:520px;color:var(--mute);font-size:1.15rem;margin:24px 0 36px}
+.budget{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.budget span{color:var(--mute);margin-right:6px}
+.chip{border:1px solid var(--line);background:var(--surf);color:var(--ink);padding:9px 18px;border-radius:99px;font:500 .95rem Figtree,sans-serif;cursor:pointer;text-decoration:none;transition:background .2s,border-color .2s}
+.chip:hover{border-color:var(--sage)}
+.chip.on{background:var(--sage-d);color:var(--on);border-color:var(--sage-d)}
+section{padding:64px 0}
+.alt{background:var(--mist)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:36px}
+.head p{color:var(--mute);max-width:440px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px;text-decoration:none;transition:border-color .2s}
+.card:hover{border-color:var(--sage)}
+.card .top{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.price{font-family:"Instrument Serif",serif;font-size:1.7rem;color:var(--sage-d);white-space:nowrap}
+.meta{color:var(--mute);font-size:.92rem}
+.tag{display:inline-block;background:var(--mist);color:var(--sage-d);padding:3px 12px;border-radius:99px;font-size:.82rem;font-weight:500}
+.tag.sand{background:var(--sand);color:var(--mute)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px}
+.cols h3{margin-bottom:10px}.cols p{color:var(--mute)}
+.bar{display:grid;grid-template-columns:minmax(120px,210px) 1fr 44px;gap:14px;align-items:center;margin:12px 0;font-size:.95rem}
+.bar i{display:block;height:10px;border-radius:99px;background:var(--sage);transform-origin:left}
+.bar div{background:var(--line);border-radius:99px;overflow:hidden}
+.bar b{text-align:right;font-weight:600}
+.filters{display:flex;flex-direction:column;gap:16px;margin-bottom:32px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row label{color:var(--mute);min-width:70px;font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:12px 16px;width:100%}
+.search{max-width:420px}
+.menu{list-style:none;padding:0;margin:0}
+.menu li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.menu li:last-child{border:0}
+.box{background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:28px}
+.det{display:grid;grid-template-columns:3fr 2fr;gap:32px;margin-top:32px}
+.stack{display:flex;flex-direction:column;gap:16px}
+form{display:flex;flex-direction:column;gap:18px;max-width:600px}
+form label{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:.95rem}
+.ok{background:var(--mist);border-radius:16px;padding:20px 24px}
+.empty{padding:48px 0;text-align:center;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+td,th{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-weight:500}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--mute);font-size:.92rem}
+footer .w{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.herobg{background:radial-gradient(circle at 88% 15%,color-mix(in srgb,var(--blue) 55%,transparent),transparent 45%),radial-gradient(circle at 5% 100%,color-mix(in srgb,var(--sage) 20%,transparent),transparent 40%)}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.plate{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.plate span{aspect-ratio:1;display:grid;place-items:center;font-size:2.8rem;background:var(--surf);border:1px solid var(--line);border-radius:28px}
+.plate span:nth-child(even){transform:translateY(22px);background:var(--mist)}
+.ico{width:48px;height:48px;border-radius:16px;background:var(--mist);display:grid;place-items:center;font-size:1.6rem;flex:none}
+.card .top{align-items:center}.card .top>div:nth-child(2){flex:1}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.cat{display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 12px;background:var(--surf);border:1px solid var(--line);border-radius:22px;text-decoration:none;font-weight:500;transition:border-color .2s,background .2s}
+.cat:hover{border-color:var(--sage);background:var(--mist)}
+.band{background:var(--sage-d);color:var(--on);border-radius:28px;padding:48px 28px;text-align:center}
+.band p{max-width:460px;margin:14px auto 26px;opacity:.92}
+.band .btn{background:var(--on);color:var(--sage-d)}
+.btn.sm{padding:8px 18px;font-size:.92rem}
+.stack .btn{text-align:center}
+.logo span.li{font-size:1.5rem}
+details{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:500}details p{color:var(--mute);margin-top:10px}
+@media (max-width:720px){.hero{grid-template-columns:1fr}.plate{grid-template-columns:repeat(3,1fr)}.plate span{font-size:2rem;border-radius:20px}.plate span:nth-child(even){transform:none}}
+.fade{animation:in .6s ease both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (max-width:720px){.hero{padding:56px 0 40px}.det{grid-template-columns:1fr}.bar{grid-template-columns:1fr 44px}.bar div{grid-column:1/2;grid-row:2}.bar b{grid-row:1;grid-column:2}section{padding:44px 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#beranda"><span class="li">🍜</span>Makanan Anak Kos</a>
+<nav id="nav">
+<a href="#beranda" data-p="beranda">Beranda</a><a href="#jelajah" data-p="jelajah">Jelajah</a><a href="#kirim" data-p="kirim">Bagikan tempat</a><a href="#favorit" data-p="favorit">Favorit</a><a href="#tentang" data-p="tentang">Tentang</a>
+</nav><a class="btn sm" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLScmj7tJIILx9N-eNKDqJxZKQ550KWDrkYwYwaD9rAoMUXu5Gw/viewform">🍴 Isi form</a></div></header>
+<main id="app"></main>
+<footer><div class="w">
+<div><strong>🍜 Makanan Anak Kos</strong><br>Rekomendasi makan murah di Kota Malang, dari sesama anak kos.</div>
+<div>Harga dan lokasi dilaporkan responden survei<br>dan belum diverifikasi langsung di lapangan.<br><a target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLScmj7tJIILx9N-eNKDqJxZKQ550KWDrkYwYwaD9rAoMUXu5Gw/viewform"><u>Bagikan rekomendasimu lewat Google Form</u></a></div>
+</div></footer>
+
+<script>
+var T=[
+{id:"t1",n:"Bakso dan Mie Ayam Pak Ragil",j:"Mie & bakso",k:"Lowokwaru",lo:"Jl. Candi, samping kuburan",m:[["Mie ayam",9000]],g:"Belum diketahui",x:"Menu yang disebut responden: mie ayam."},
+{id:"t2",n:"Warung Bu Nik",j:"Ayam & lalapan",k:"Sukun",lo:"Kantin FEB UNMER",m:[["Geprek",12000]],g:"Belum diketahui",x:"Satuan harga belum dijelaskan responden."},
+{id:"t3",n:"Warung Lalapan Bu Siti",j:"Ayam & lalapan",k:"Lowokwaru",lo:"Jl. Terusan Sigura-gura, 20 meter di kanan jalan, depan pertigaan menuju Hoonian Sigura-gura",m:[["Nasi lalapan ayam crispy",10000],["Nasi ayam bakar",null],["Tempe bakar",null]],g:"Ada, tapi informasinya belum lengkap",x:""},
+{id:"t4",n:"Warung Pecel Bu Agus",j:"Nasi",k:"Klojen",lo:"Depan futsal Mandala",m:[["Nasi campur",13000]],g:"Sudah ada di Google Maps",x:""},
+{id:"t5",n:"Tahu Telur Jl. Surabaya",j:"Jajanan",k:"Lowokwaru",lo:"Sebelah kanan Indomaret, Jl. Surabaya",m:[["Tahu telur",12000]],g:"Belum diketahui",x:""},
+{id:"t6",n:"Kedai Fekha",j:"Ayam & lalapan",k:"Lowokwaru",lo:"Patokan belum dicantumkan",m:[["Ayam cabe garam",15000]],g:"Belum diketahui",x:"Kata responden: bersih dan hangat."},
+{id:"t7",n:"Nasi Goreng Ambarawa",j:"Nasi",k:"Lowokwaru",lo:"Jl. Terusan Ambarawa, Sumbersari, depan Latansa",m:[["Nasi goreng",12000],["Mie goreng",12000],["Nasi goreng mawut",13000],["Tambah telur",3000]],g:"Belum ada di Google Maps",x:""},
+{id:"t8",n:"Lalapan Cak Purnama",j:"Ayam & lalapan",k:"Lowokwaru",lo:"Jl. Bendungan Sutami, Sumbersari, samping Reez Barbershop",m:[["Nasi ayam goreng",13000]],g:"Belum ada di Google Maps",x:""},
+{id:"t9",n:"Soto Ayam Pak Imam",j:"Soto",k:"Lowokwaru",lo:"Jl. Bendungan Kedung Ombo, Sumbersari, samping gang ITN",m:[["Soto ayam reguler",10000],["Soto original",12000],["Soto ayam babon spesial",15000]],g:"Sudah ada di Google Maps",x:"Kadang ada promo di hari Jumat."},
+{id:"t10",n:"Depot Mie Tjahaja",j:"Mie & bakso",k:"Lowokwaru",lo:"Daerah Merjosari, tempatnya kecil",m:[["Mie chili oil daging jamur",19000]],g:"Ada, tapi informasinya belum lengkap",x:"Harga berubah-ubah karena sering dipesan lewat aplikasi online."}
+];
+var JENIS=["Semua","Mie & bakso","Ayam & lalapan","Nasi","Soto","Jajanan"];
+var IC={"Semua":"🍽️","Mie & bakso":"🍜","Ayam & lalapan":"🍗","Nasi":"🍛","Soto":"🍲","Jajanan":"🍢"};
+var FORM="https://docs.google.com/forms/d/e/1FAIpQLScmj7tJIILx9N-eNKDqJxZKQ550KWDrkYwYwaD9rAoMUXu5Gw/viewform";
+var st={b:0,j:"Semua",q:""},fav=[];
+try{fav=JSON.parse(localStorage.getItem("fav")||"[]")}catch(e){fav=[]}
+function sv(){try{localStorage.setItem("fav",JSON.stringify(fav))}catch(e){}}
+function rp(n){return "Rp"+n.toLocaleString("id-ID")}
+function lo(t){return Math.min.apply(null,t.m.map(function(x){return x[1]}).filter(Boolean))}
+function find(id){return T.filter(function(t){return t.id===id})[0]}
+function card(t){
+return '<a class="card" href="#'+t.id+'"><div class="top"><div class="ico">'+IC[t.j]+'</div><div><h3>'+t.n+'</h3><div class="meta">'+t.k+'</div></div><div class="price">'+rp(lo(t))+'</div></div>'+
+'<div class="meta">'+t.m.map(function(x){return x[0]}).slice(0,3).join(", ")+'</div><div class="meta">'+t.lo+'</div>'+
+'<div><span class="tag">'+t.j+'</span> <span class="tag sand">Dilaporkan responden</span></div></a>'}
+function bars(a,max){return a.map(function(r){return '<div class="bar"><span>'+r[0]+'</span><div><i style="width:'+(r[1]/max*100)+'%"></i></div><b>'+r[1]+'</b></div>'}).join("")}
+
+var P={
+beranda:function(){
+var pop=T.slice().sort(function(a,b){return lo(a)-lo(b)}).slice(0,3);
+return '<div class="herobg"><div class="w hero fade"><div><h1>Makan enak,<br>dompet tetap tenang.</h1><p class="lead">Kumpulan tempat makan murah di Malang yang direkomendasikan sesama mahasiswa dan anak kos, lengkap dengan menu dan harga.</p>'+
+'<div class="budget"><span>Budget sekali makan:</span><a class="chip" href="#jelajah" data-b="10000">💸 Sampai Rp10.000</a><a class="chip" href="#jelajah" data-b="15000">💸 Sampai Rp15.000</a><a class="chip" href="#jelajah" data-b="20000">💸 Sampai Rp20.000</a></div></div>'+
+'<div class="plate" aria-hidden="true"><span>🍜</span><span>🍗</span><span>🍛</span><span>🍲</span><span>🍢</span><span>🥤</span></div></div></div>'+
+'<section><div class="w"><div class="head"><h2>Mau makan apa?</h2><p>Pilih jenis makanan favoritmu.</p></div><div class="cats">'+JENIS.slice(1).map(function(x){return '<a class="cat" href="#jelajah" data-j="'+x+'"><span class="ico">'+IC[x]+'</span>'+x+'</a>'}).join("")+'</div></div></section>'+
+'<section class="alt"><div class="w"><div class="head"><h2>Paling hemat</h2><p>Tiga tempat dengan harga menu termurah dari rekomendasi yang masuk.</p></div><div class="grid">'+pop.map(card).join("")+'</div></div></section>'+
+'<section><div class="w" style="text-align:center"><h2>Bingung makan apa hari ini?</h2><p class="meta" style="margin:14px 0 24px">Biar kami yang pilihkan dari tempat murah yang ada.</p><button class="btn" data-r="1">🎲 Acak tempat makan</button><div id="rnd" style="margin:28px auto 0;max-width:420px;text-align:left"></div></div></section>'+
+'<section class="alt"><div class="w"><div class="head"><h2>Dibuat untuk kebutuhan anak kos</h2></div><div class="cols">'+
+'<div><h3>Harga terlihat jelas</h3><p>Setiap kartu menampilkan harga menu, bukan hanya nama tempat. Sebanyak 15 dari 17 responden meminta informasi ini.</p></div>'+
+'<div><h3>Menu dan lokasi lengkap</h3><p>Lihat apa saja yang dijual dan patokan lokasinya, termasuk tempat kecil yang belum tentu muncul di pencarian peta.</p></div>'+
+'<div><h3>Rekomendasi dari teman</h3><p>Informasi berasal dari orang yang sudah pernah makan di sana, lalu diberi label status verifikasi.</p></div></div></div></section>'+
+'<section><div class="w"><div class="band"><h2>Punya warung langganan? 🍴</h2><p>Bagikan tempat makan murah yang kamu tahu supaya anak kos lain ikut terbantu.</p><a class="btn" href="#kirim">Bagikan tempat makan</a></div></div></section>'},
+
+jelajah:function(){
+var r=T.filter(function(t){return (!st.b||lo(t)<=st.b)&&(st.j==="Semua"||t.j===st.j)&&(t.n+t.m.join()+t.lo).toLowerCase().indexOf(st.q.toLowerCase())>-1}).sort(function(a,b){return lo(a)-lo(b)});
+return '<div class="w fade" style="padding-top:56px;padding-bottom:64px"><div class="head"><h2>Jelajah tempat makan</h2><p>Urut dari harga menu termurah. Pilih budget dan jenis makanan untuk mempersempit hasil.</p></div>'+
+'<div class="filters"><input class="search" id="q" type="search" placeholder="Cari nama tempat, menu, atau lokasi" aria-label="Cari" value="'+st.q+'">'+
+'<div class="row"><label>Budget</label>'+[[0,"Semua"],[10000,"≤ Rp10 rb"],[15000,"≤ Rp15 rb"],[20000,"≤ Rp20 rb"]].map(function(x){return '<button class="chip'+(st.b===x[0]?' on':'')+'" data-b="'+x[0]+'">'+x[1]+'</button>'}).join("")+'</div>'+
+'<div class="row"><label>Jenis</label>'+JENIS.map(function(x){return '<button class="chip'+(st.j===x?' on':'')+'" data-j="'+x+'">'+IC[x]+' '+x+'</button>'}).join("")+'</div></div>'+
+'<p class="meta" style="margin-bottom:16px">'+r.length+' tempat ditemukan</p>'+
+(r.length?'<div class="grid">'+r.map(card).join("")+'</div>':'<div class="empty">Tidak ada tempat yang cocok. Longgarkan budget atau ganti jenis makanan.</div>')+'</div>'},
+
+detail:function(t){
+var f=fav.indexOf(t.id)>-1;
+return '<div class="w fade" style="padding-top:40px;padding-bottom:72px"><a class="meta" href="#jelajah">Kembali ke jelajah</a>'+
+'<div style="margin-top:20px"><span class="tag">'+IC[t.j]+' '+t.j+'</span> <span class="tag sand">Kec. '+t.k+'</span><h1 style="font-size:clamp(2.2rem,6vw,3.6rem);margin-top:16px">'+t.n+'</h1></div>'+
+'<div class="det"><div class="box"><h3>Menu dan harga</h3><ul class="menu" style="margin-top:12px">'+t.m.map(function(x){return '<li><span>'+x[0]+'</span><strong>'+(x[1]?rp(x[1]):'Harga belum dilaporkan')+'</strong></li>'}).join("")+'</ul>'+(t.x?'<p class="meta" style="margin-top:12px">'+t.x+'</p>':'')+'</div>'+
+'<div class="stack"><div class="box"><h3>Lokasi</h3><p style="margin-top:8px">'+t.lo+'</p><p class="meta" style="margin-top:8px">Status di Google Maps: '+t.g+'</p></div>'+
+'<div class="ok"><strong>Belum diverifikasi.</strong><p class="meta" style="margin-top:4px">Harga dan lokasi berasal dari laporan responden dan bisa berubah. Cek ulang di tempat.</p></div>'+
+'<button class="btn'+(f?'':' ghost')+'" data-f="'+t.id+'">'+(f?'❤️ Tersimpan di favorit':'🤍 Simpan ke favorit')+'</button><a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(t.n+' '+t.lo+' Malang')+'">📍 Cari di Google Maps</a><button class="btn ghost" data-s="1">🔗 Bagikan tautan</button></div></div>'+
+'<div class="box" style="margin-top:32px"><h3>Ulasan porsi</h3><p class="meta" style="margin-top:8px">Belum ada ulasan untuk tempat ini. Pernah makan di sini? <a href="#kirim"><u>Bagikan pengalamanmu</u></a>.</p></div></div>'},
+
+favorit:function(){
+var r=T.filter(function(t){return fav.indexOf(t.id)>-1});
+return '<div class="w fade" style="padding-top:56px;padding-bottom:72px"><div class="head"><h2>Tempat favoritmu</h2><p>Simpan tempat yang ingin kamu kunjungi nanti.</p></div>'+
+(r.length?'<div class="grid">'+r.map(card).join("")+'</div>':'<div class="empty"><p>Belum ada favorit. Buka halaman tempat makan lalu pilih “Simpan ke favorit”.</p><p style="margin-top:20px"><a class="btn" href="#jelajah">Jelajah tempat makan</a></p></div>')+'</div>'},
+
+kirim:function(){
+return '<div class="w fade" style="padding-top:56px;padding-bottom:72px"><div class="head"><h2>Bagikan tempat makan</h2><p>Rekomendasimu dikumpulkan lewat Google Form, lalu diverifikasi sebelum tampil di website.</p></div>'+
+'<div class="grid">'+[["📝","Siapkan infonya","Nama tempat, menu dan harga, patokan lokasi, serta kecamatan. Tambahkan jam buka kalau kamu tahu."],["🍴","Isi Google Form","Buka formulir, tulis rekomendasimu, lalu kirim. Tidak perlu akun khusus di website ini."],["✅","Kami verifikasi","Tim mengecek harga dan lokasi, lalu menambahkan tempatnya ke daftar jelajah."]].map(function(s,i){return '<div class="box"><span class="ico">'+s[0]+'</span><h3 style="margin:14px 0 8px">'+(i+1)+'. '+s[1]+'</h3><p class="meta">'+s[2]+'</p></div>'}).join("")+'</div>'+
+'<div class="band" style="margin-top:32px"><h2>Siap berbagi? 🍛</h2><p>Satu rekomendasi darimu bisa menghemat uang makan banyak anak kos.</p><a class="btn" target="_blank" rel="noopener" href="'+FORM+'">🍴 Buka Google Form</a></div></div>'},
+
+tentang:function(){
+return '<div class="w fade" style="padding-top:56px;padding-bottom:24px"><div class="head"><h2>Tentang proyek ini</h2><p>Website ini lahir dari survei kebutuhan anak kos di Kota Malang dan dirancang mengikuti hasilnya.</p></div>'+
+'<div class="cols"><div><h3>Masalahnya</h3><p>Informasi kuliner sudah banyak, tetapi jarang menjawab pertanyaan anak kos: berapa harganya, seberapa besar porsinya, dan di mana tepatnya.</p></div><div><h3>Idenya</h3><p>Mengumpulkan rekomendasi langsung dari mahasiswa, anak kos, dan pekerja, lalu melengkapinya dengan harga, menu, dan status verifikasi.</p></div></div></div>'+
+'<section><div class="w"><div class="head"><h2>Temuan survei</h2><p>Dari 17 responden, 15 di antaranya mahasiswa. Hasil bersifat indikatif, bukan mewakili seluruh warga Malang.</p></div>'+
+'<div class="cols" style="gap:48px"><div><h3 style="margin-bottom:12px">Hambatan mencari makan murah</h3>'+bars([["Sulit tahu porsi",12],["Info menu kurang lengkap",9]],17)+
+'<h3 style="margin:28px 0 12px">Informasi yang dibutuhkan</h3>'+bars([["Kisaran harga",15],["Daftar menu",14]],17)+'</div>'+
+'<div><h3 style="margin-bottom:12px">Fitur paling dipilih</h3>'+bars([["Filter harga",13],["Filter jenis makanan",11],["Rating dan komentar",10],["Pencarian terdekat",9]],17)+
+'<h3 style="margin:28px 0 12px">Cara menemukan tempat makan</h3>'+bars([["TikTok",12],["Saran teman",11],["Google Maps",5]],17)+'</div></div></div></section>'+
+'<section class="alt"><div class="w"><div class="head"><h2>Apa yang dipertimbangkan saat memilih?</h2></div><table><tr><th>Faktor</th><th>Responden</th><th>Persentase</th></tr>'+
+[["Harga",17,"100%"],["Porsi",10,"58,8%"],["Jarak",10,"58,8%"],["Rasa",9,"52,9%"],["Parkir",5,"29,4%"],["Kebersihan",5,"29,4%"]].map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td></tr>'}).join("")+'</table></div></section>'+
+'<section><div class="w"><div class="head"><h2>Tim penyusun</h2><p>Mahasiswa Pendidikan Geografi, angkatan 2025.</p></div><div class="team">'+
+[["Dimas Satriya Anuraga","Ketua, koordinator dan konseptor"],["Moch Ichromu Nuril Fajri","Riset dan pengumpulan data"],["Santo Juan Manuel Simarmata","Analisis data"],["Mukammad Gusti Kharisudin Firdaus","UI dan prototipe"]].map(function(x){return '<div class="box"><strong>'+x[0]+'</strong><p class="meta">'+x[1]+'</p></div>'}).join("")+'</div></div></section>'+
+'<section class="alt"><div class="w" style="max-width:760px"><div class="head"><h2>Pertanyaan umum</h2></div>'+
+[["Apakah harga di sini pasti?","Belum tentu. Harga berasal dari laporan pengguna dan bisa berubah. Setiap tempat diberi label status verifikasi, jadi cek ulang di lokasi."],["Dari mana datanya?","Dari survei Google Form terhadap mahasiswa, anak kos, dan pekerja di Kota Malang."],["Bagaimana menambahkan tempat makan?","Isi Google Form lewat halaman Bagikan tempat. Setelah diverifikasi, tempat itu muncul di daftar jelajah."]].map(function(q){return '<details><summary>'+q[0]+'</summary><p>'+q[1]+'</p></details>'}).join("")+'<p style="margin-top:24px"><a class="btn" target="_blank" rel="noopener" href="'+FORM+'">🍴 Isi Google Form</a></p></div></section>'}
+};
+
+function route(){
+var h=(location.hash||"#beranda").slice(1),t=find(h),a=document.getElementById("app");
+a.innerHTML=t?P.detail(t):(P[h]?P[h]():P.beranda());
+var cur=t?"jelajah":(P[h]?h:"beranda");
+document.querySelectorAll("#nav a").forEach(function(x){x.classList.toggle("on",x.dataset.p===cur)});
+document.title=(t?t.n+" | ":"")+"Makanan Anak Kos";
+var q=document.getElementById("q");if(q){q.oninput=function(){st.q=q.value;var p=q.selectionStart;route();var n=document.getElementById("q");n.focus();n.setSelectionRange(p,p)}}
+var fm=document.getElementById("fm");if(fm)fm.onsubmit=function(e){e.preventDefault();fm.hidden=true;document.getElementById("done").hidden=false}
+window.scrollTo(0,0)}
+document.addEventListener("click",function(e){
+var c=e.target.closest("[data-b],[data-j],[data-f],[data-r],[data-s]");if(!c)return;
+if(c.dataset.r){document.getElementById("rnd").innerHTML=card(T[Math.floor(Math.random()*T.length)]);return}
+if(c.dataset.s){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){c.textContent="✅ Tautan disalin"}).catch(function(){})}return}
+if(c.dataset.f){var i=fav.indexOf(c.dataset.f);i>-1?fav.splice(i,1):fav.push(c.dataset.f);sv();var y=window.scrollY;route();window.scrollTo(0,y);return}
+if(c.dataset.b!==undefined)st.b=+c.dataset.b;
+if(c.dataset.j)st.j=c.dataset.j;
+if(c.tagName==="BUTTON"){var y2=window.scrollY;route();window.scrollTo(0,y2)}});
+window.addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
